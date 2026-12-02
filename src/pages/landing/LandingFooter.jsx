@@ -10,11 +10,11 @@ export default function LandingFooter() {
           <Logo size="sm" />
           <span className="text-[14px] font-medium">{BRAND_NAME}</span>
         </div>
-        <p className="text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.4)' }}>
+        <p className="text-[11px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.4)' }}>
           {COPYRIGHT} · Designed &amp; built by {OWNER_NAME}
         </p>
       </div>
-      <p className="max-w-[56ch] text-[11.5px] leading-relaxed" style={{ color: 'rgba(20,32,29,0.4)' }}>
+      <p className="max-w-[56ch] text-[11px] leading-relaxed" style={{ color: 'rgba(20,32,29,0.4)' }}>
         Cadaveric photographs on this page: David L. Bassett, MD, Bassett Collection of Stereoscopic Images of Human
         Anatomy, © Stanford University (Lane Medical Library), licensed CC BY-SA 4.0. For educational use.
       </p>

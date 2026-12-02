@@ -23,7 +23,7 @@ export default function MethodSection({ reduced }) {
   return (
     <section id="method" className="mx-auto w-full max-w-[1240px] px-5 py-24 sm:px-8">
       <Reveal reduced={reduced} className="max-w-2xl">
-        <p className="text-[12px] tracking-normal text-teal-700/80 font-medium">The method</p>
+        <p className="text-[11px] tracking-normal text-teal-700/80 font-medium">The method</p>
         <h2 className="mt-3 text-[clamp(1.6rem,3.2vw,2.64rem)] leading-[1.04] tracking-[-0.025em]" style={SERIF}>
           Built around how the spotter is actually <span className="text-teal-700">examined.</span>
         </h2>
