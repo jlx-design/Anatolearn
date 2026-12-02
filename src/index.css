@@ -1,11 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Merriweather:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-@font-face { font-family: 'Proxima Nova'; font-style: normal; font-weight: 400; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/proxima-nova-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Helvetica'; font-style: normal; font-weight: 400; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/helvetica-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Helvetica'; font-style: normal; font-weight: 700; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/helvetica-700-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Recoleta'; font-style: normal; font-weight: 400; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/recoleta-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Recoleta'; font-style: normal; font-weight: 700; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/recoleta-700-normal.woff2') format('woff2'); }
-@font-face { font-family: 'American Typewriter'; font-style: normal; font-weight: 300; font-display: swap; src: url('https://media.base44.com/files/public/builder-assets/wix-fonts/american-typewriter-300-normal.woff2') format('woff2'); }
 
 @tailwind base;
 @tailwind components;

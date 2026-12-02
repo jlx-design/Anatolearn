@@ -1,6 +1,6 @@
 // Real cadaveric photographs from the Bassett Collection (Stanford University, CC BY-SA 4.0),
-// copied into the app's own media library.
-export const MEDIA = 'https://media.base44.com/images/public/6ae5787fa511c65e1b658e96/';
+// copied into the app's own Supabase storage.
+export const MEDIA = 'https://yturkmopcxrbnkzfmcfx.supabase.co/storage/v1/object/public/public/media/';
 export const HERO_PLATE = {
   src: `${MEDIA}8b05f0892_bassett_UDB0091004_photo.jpg`,
   caption: 'Left axilla · brachial plexus and axillary artery',

@@ -1,7 +1,7 @@
 // Official JLn Anatolearn logo. Wired into every logo slot in the app —
 // landing page, sidebar, auth screens and the home-screen icon in index.html.
 export const OFFICIAL_LOGO_URL =
-  'https://media.base44.com/images/public/6ae5787fa511c65e1b658e96/316b46194_IMG_0963.jpg';
+  'https://yturkmopcxrbnkzfmcfx.supabase.co/storage/v1/object/public/public/media/logo.jpg';
 
 export const BRAND_NAME = 'JLn Anatolearn';
 export const BRAND_SHORT_NAME = 'JLn Alearn';
