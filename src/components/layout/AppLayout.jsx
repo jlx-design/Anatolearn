@@ -109,7 +109,9 @@ function UserCard({ user, onSignOut }) {
 
 export default function AppLayout() {
   const { user, logout } = useAuth();
-  const { isAdmin } = useIsAdmin();
+  const { isAdmin: verifiedAdmin, mfaRequired } = useIsAdmin();
+  // Show the admin menu to the administrator even before the second step; the admin pages ask for the code.
+  const isAdmin = verifiedAdmin || mfaRequired;
   const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
 

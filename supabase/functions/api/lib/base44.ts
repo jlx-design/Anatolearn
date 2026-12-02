@@ -34,12 +34,22 @@ export function createClientFromRequest(req: Request) {
         const { data: row } = await admin
           .from('records').select('*').eq('entity', 'User').eq('id', data.user.id).maybeSingle();
         const record = flatten(row) || {};
+        // Assurance level of this session: 'aal2' only after the second step (authenticator code).
+        let aal = 'aal1';
+        try {
+          const part = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+          aal = JSON.parse(atob(part + '='.repeat((4 - (part.length % 4)) % 4))).aal || 'aal1';
+        } catch { /* keep aal1 */ }
+        const role = record.role || 'user';
         cachedUser = {
           ...record,
           id: data.user.id,
           email: data.user.email,
           full_name: record.full_name || data.user.user_metadata?.full_name || '',
-          role: record.role || 'user',
+          aal,
+          // Admin rights only count once the second step is done on this sign-in.
+          role: role === 'admin' && aal !== 'aal2' ? 'user' : role,
+          admin_mfa_pending: role === 'admin' && aal !== 'aal2',
         };
         return cachedUser;
       },

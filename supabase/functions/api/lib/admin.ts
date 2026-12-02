@@ -8,6 +8,7 @@ export function isAdminEmail(email) {
   return !!email && ADMIN_EMAILS.includes(String(email).toLowerCase().trim());
 }
 
+// An administrator must also have passed two-step verification on this sign-in.
 export function isAdminUser(user) {
-  return !!user && isAdminEmail(user.email);
+  return !!user && isAdminEmail(user.email) && user.aal === 'aal2';
 }

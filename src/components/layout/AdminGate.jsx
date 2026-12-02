@@ -2,9 +2,10 @@ import { Link } from 'react-router-dom';
 import { ShieldAlert } from 'lucide-react';
 import useIsAdmin from '@/hooks/useIsAdmin';
 import { Button } from '@/components/ui/button';
+import AdminTwoStep from '@/components/layout/AdminTwoStep';
 
 export default function AdminGate({ children }) {
-  const { loading, isAdmin } = useIsAdmin();
+  const { loading, isAdmin, mfaRequired, recheck } = useIsAdmin();
 
   if (loading) {
     return (
@@ -12,6 +13,11 @@ export default function AdminGate({ children }) {
         <div className="h-6 w-6 animate-spin rounded-full border-2 border-border border-t-primary" />
       </div>
     );
+  }
+
+  if (mfaRequired) {
+    // The administrator account, but this sign-in has not passed the second step yet.
+    return <AdminTwoStep onVerified={() => window.location.reload()} />;
   }
 
   if (!isAdmin) {
