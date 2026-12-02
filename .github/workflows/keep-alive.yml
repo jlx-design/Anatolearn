@@ -1,0 +1,19 @@
+name: Keep Supabase awake
+
+# Free Supabase projects pause after a week without traffic. One small request a day prevents that.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping the API
+        run: |
+          curl -fsS -X POST \
+            -H "Content-Type: application/json" \
+            -H "apikey: sb_publishable_s3mnU_JufrM7kRseomGvKw_k2JFOn4n" \
+            -d '{}' \
+            https://yturkmopcxrbnkzfmcfx.supabase.co/functions/v1/api/getPublicStats
