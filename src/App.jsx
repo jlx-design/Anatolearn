@@ -31,6 +31,7 @@ import Progress from './pages/Progress';
 import Profile from './pages/Profile';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import AdminAnalytics from './pages/admin/AdminAnalytics';
+import AdminVerify from './pages/AdminVerify';
 import AdminNotes from './pages/admin/AdminNotes';
 import AdminImages from './pages/admin/AdminImages';
 import AdminImports from './pages/admin/AdminImports';
@@ -77,6 +78,7 @@ const AuthenticatedApp = () => {
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
+      <Route path="/admin/verify" element={<AdminVerify />} />
       <Route path="/register" element={<Register />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />

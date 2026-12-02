@@ -34,22 +34,19 @@ export function createClientFromRequest(req: Request) {
         const { data: row } = await admin
           .from('records').select('*').eq('entity', 'User').eq('id', data.user.id).maybeSingle();
         const record = flatten(row) || {};
-        // Assurance level of this session: 'aal2' only after the second step (authenticator code).
-        let aal = 'aal1';
-        try {
-          const part = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
-          aal = JSON.parse(atob(part + '='.repeat((4 - (part.length % 4)) % 4))).aal || 'aal1';
-        } catch { /* keep aal1 */ }
+        // Admin rights are decided by the database (public.is_admin): the admin identity AND a
+        // second step on this sign-in (opened from the email link, or confirmed by email).
+        const { data: verifiedAdmin } = await userClient.rpc('is_admin');
         const role = record.role || 'user';
+        const adminIdentity = role === 'admin' || ['jnyaope@gmail.com', 'jnyoape@gmail.com'].includes(String(data.user.email || '').toLowerCase());
         cachedUser = {
           ...record,
           id: data.user.id,
           email: data.user.email,
           full_name: record.full_name || data.user.user_metadata?.full_name || '',
-          aal,
-          // Admin rights only count once the second step is done on this sign-in.
-          role: role === 'admin' && aal !== 'aal2' ? 'user' : role,
-          admin_mfa_pending: role === 'admin' && aal !== 'aal2',
+          aal: verifiedAdmin === true ? 'aal2' : 'aal1',
+          role: verifiedAdmin === true ? 'admin' : role === 'admin' ? 'user' : role,
+          admin_mfa_pending: adminIdentity && verifiedAdmin !== true,
         };
         return cachedUser;
       },
