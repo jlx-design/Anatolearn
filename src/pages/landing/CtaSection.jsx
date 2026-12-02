@@ -9,7 +9,7 @@ export default function CtaSection({ user, reduced, startHref }) {
       <Reveal reduced={reduced}>
         <div className="relative overflow-hidden rounded-[32px] px-8 py-16 text-center sm:px-16 sm:py-20" style={{ background: '#0f766e', color: INK }}>
           <Brain className="mx-auto h-8 w-8" strokeWidth={1.4} />
-          <h2 className="mx-auto mt-6 max-w-[18ch] text-[clamp(2.2rem,5vw,4rem)] leading-[1] tracking-[-0.03em]" style={SERIF}>
+          <h2 className="mx-auto mt-6 max-w-[18ch] text-[clamp(1.76rem,4vw,3.2rem)] leading-[1] tracking-[-0.03em]" style={SERIF}>
             Walk into the spotter having done it before.
           </h2>
           <p className="mx-auto mt-5 max-w-[44ch] text-[15px] leading-relaxed" style={{ color: 'rgba(247,244,238,0.8)' }}>

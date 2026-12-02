@@ -19,7 +19,7 @@ export default function FeaturesSection({ reduced }) {
             <div className="absolute inset-0 bg-gradient-to-t from-[#14201d] via-[#14201d]/60 to-transparent" />
             <div className="relative flex h-full flex-col justify-end p-8 sm:p-10">
               <ScanSearch className="h-6 w-6 text-teal-300" strokeWidth={1.5} />
-              <h3 className="mt-4 max-w-[18ch] text-[30px] leading-[1.08] tracking-[-0.02em]" style={SERIF}>
+              <h3 className="mt-4 max-w-[18ch] text-[24px] leading-[1.08] tracking-[-0.02em]" style={SERIF}>
                 Zoom into tissue the way you would in the lab.
               </h3>
               <p className="mt-3 max-w-[48ch] text-[14.5px] leading-relaxed" style={{ color: 'rgba(247,244,238,0.75)' }}>

@@ -20,7 +20,7 @@ export default function RegionsSection({ user, reduced, regions }) {
               <span className="w-8 font-mono text-[11px] tabular-nums" style={{ color: 'rgba(20,32,29,0.35)' }}>
                 {String(index + 1).padStart(2, '0')}
               </span>
-              <span className="flex-1 text-[clamp(1.4rem,3vw,2.3rem)] leading-none tracking-[-0.02em] transition-transform duration-500 group-hover:translate-x-2" style={SERIF}>
+              <span className="flex-1 text-[clamp(1.12rem,2.4vw,1.84rem)] leading-none tracking-[-0.02em] transition-transform duration-500 group-hover:translate-x-2" style={SERIF}>
                 {region.name}
               </span>
               <span className="hidden max-w-[40ch] truncate text-[13px] md:block" style={{ color: 'rgba(20,32,29,0.45)' }}>

@@ -7,7 +7,7 @@ export default function LibrarySection({ reduced, counts }) {
       <div className="mx-auto mb-8 flex w-full max-w-[1240px] flex-col gap-3 px-5 sm:flex-row sm:items-end sm:justify-between sm:px-8">
         <div>
           <p className="text-[12px] tracking-normal text-teal-700/80 font-medium">The specimen room</p>
-          <h2 className="mt-3 max-w-[22ch] text-[clamp(1.9rem,3.6vw,2.9rem)] leading-[1.05] tracking-[-0.02em]" style={SERIF}>
+          <h2 className="mt-3 max-w-[22ch] text-[clamp(1.52rem,2.88vw,2.32rem)] leading-[1.05] tracking-[-0.02em]" style={SERIF}>
             {counts ? counts.plates : 'Over 160'} real dissections, every region, every layer.
           </h2>
         </div>

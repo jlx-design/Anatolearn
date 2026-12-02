@@ -19,7 +19,7 @@ export default function FounderSection({ reduced }) {
           </div>
         </div>
         <blockquote>
-          <p className="text-[clamp(1.35rem,2.4vw,1.9rem)] leading-[1.35] tracking-[-0.01em]" style={SERIF}>
+          <p className="text-[clamp(1.08rem,1.92vw,1.52rem)] leading-[1.35] tracking-[-0.01em]" style={SERIF}>
             “Built by a student who watched classmates lose marks in the spotter, not from lack of study, but from lack of realistic practice.”
           </p>
         </blockquote>
