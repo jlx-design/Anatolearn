@@ -11,7 +11,7 @@ export default function LandingHeader({ user, startHref }) {
         <Logo size="sm" />
         <span className="text-[15px] font-medium tracking-tight">{BRAND_NAME}</span>
       </Link>
-      <nav className="hidden items-center gap-8 font-mono text-[10.5px] uppercase tracking-[0.2em] md:flex" style={{ color: 'rgba(20,32,29,0.6)' }}>
+      <nav className="hidden items-center gap-8 text-[12px] tracking-normal md:flex font-medium" style={{ color: 'rgba(20,32,29,0.6)' }}>
         <a href="#method" className="transition-colors hover:text-black">Method</a>
         <a href="#library" className="transition-colors hover:text-black">Library</a>
         <a href="#features" className="transition-colors hover:text-black">Features</a>

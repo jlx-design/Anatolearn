@@ -30,6 +30,7 @@ import AiTutor from './pages/AiTutor';
 import Progress from './pages/Progress';
 import Profile from './pages/Profile';
 import AdminDashboard from './pages/admin/AdminDashboard';
+import AdminAnalytics from './pages/admin/AdminAnalytics';
 import AdminNotes from './pages/admin/AdminNotes';
 import AdminImages from './pages/admin/AdminImages';
 import AdminImports from './pages/admin/AdminImports';
@@ -104,6 +105,7 @@ const AuthenticatedApp = () => {
           <Route path="/admin/questions" element={<AdminGate><AdminQuestions /></AdminGate>} />
           <Route path="/admin/stations" element={<AdminGate><AdminStations /></AdminGate>} />
           <Route path="/admin/exams" element={<AdminGate><AdminExams /></AdminGate>} />
+          <Route path="/admin/analytics" element={<AdminGate><AdminAnalytics /></AdminGate>} />
           <Route path="/admin/students" element={<AdminGate><AdminStudents /></AdminGate>} />
           <Route path="/admin/settings" element={<AdminGate><AdminSettings /></AdminGate>} />
         </Route>

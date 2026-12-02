@@ -60,7 +60,7 @@ export default function PracticeQuestion({
             <button
               type="button"
               onClick={() => setHintOpen((current) => !current)}
-              className="mt-2 inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground hover:text-foreground"
+              className="mt-2 inline-flex items-center gap-1.5 text-[11px] tracking-normal text-muted-foreground hover:text-foreground font-medium"
             >
               <Lightbulb className="h-3 w-3" /> {hintOpen ? 'Hide hint' : 'Reveal hint'}
             </button>

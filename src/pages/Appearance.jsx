@@ -120,7 +120,7 @@ export default function Appearance() {
         <section className="panel p-4 sm:p-5">
           <div className="flex items-center justify-between">
             <Label className="eyebrow">Theme presets</Label>
-            <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+            <span className="text-[11px] tracking-normal text-muted-foreground font-medium">
               {mode === 'dark' ? 'Dark palette shown' : 'Light palette shown'}
             </span>
           </div>
@@ -192,7 +192,7 @@ export default function Appearance() {
             })}
           </div>
           <div className="mt-3 flex flex-wrap items-center gap-2">
-            <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">Chart palette</span>
+            <span className="text-[11px] tracking-normal text-muted-foreground font-medium">Chart palette</span>
             {tokens.charts.map((colour, index) => (
               <span key={index} className="h-4 w-8 rounded-sm" style={{ backgroundColor: `hsl(${colour})` }} />
             ))}
@@ -239,7 +239,7 @@ export default function Appearance() {
                 <span className="block text-[15px] font-semibold leading-tight" style={{ fontFamily: type.heading }}>
                   {type.name}
                 </span>
-                <span className="mt-1 block text-[10.5px] uppercase tracking-[0.12em] text-muted-foreground">Heading voice</span>
+                <span className="mt-1 block text-[12px] tracking-normal text-muted-foreground font-medium">Heading voice</span>
                 <span className="mt-1 block text-[11.5px] leading-snug text-muted-foreground" style={{ fontFamily: type.body }}>
                   Long head of biceps brachii · musculocutaneous nerve
                 </span>

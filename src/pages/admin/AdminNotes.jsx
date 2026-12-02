@@ -134,11 +134,11 @@ export default function AdminNotes() {
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
                   <p className="text-[13.5px] font-medium">{note.title}</p>
-                  <Badge variant={note.status === 'published' ? 'secondary' : 'outline'} className="font-mono text-[9px] uppercase tracking-[0.12em]">
+                  <Badge variant={note.status === 'published' ? 'secondary' : 'outline'} className="text-[11px] tracking-normal font-medium">
                     {note.status}
                   </Badge>
                 </div>
-                <p className="mt-0.5 font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                <p className="mt-0.5 text-[11px] tracking-normal text-muted-foreground font-medium">
                   {[note.course, regionName(note.region), note.level, note.programme].filter(Boolean).join(' · ') || note.file_name}
                 </p>
               </div>

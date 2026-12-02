@@ -19,7 +19,7 @@ export default function PlateStrip({ reduced }) {
           >
             <img src={plate.src} alt={plate.title} loading="lazy" className="h-full w-full object-cover opacity-90 transition-transform duration-700 group-hover:scale-105" />
             <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-4 pb-3 pt-10">
-              <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-teal-200/80">{plate.label}</p>
+              <p className="text-[11px] tracking-normal text-teal-200/80 font-medium">{plate.label}</p>
               <p className="mt-0.5 text-[13px]" style={{ color: '#f7f4ee' }}>{plate.title}</p>
             </figcaption>
           </figure>

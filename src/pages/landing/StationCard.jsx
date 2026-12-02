@@ -67,11 +67,11 @@ export default function StationCard({ reduced }) {
     >
       <div className="flex items-center justify-between px-5 py-3.5" style={{ borderBottom: '1px solid rgba(20,32,29,0.1)' }}>
         <div className="flex items-center gap-3">
-          <span className="font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: 'rgba(20,32,29,0.55)' }}>
+          <span className="text-[12px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.55)' }}>
             Station
           </span>
           <span className="text-[22px] leading-none" style={{ ...SERIF, color: BONE }}>07</span>
-          <span className="font-mono text-[10px] uppercase tracking-[0.22em]" style={{ color: 'rgba(20,32,29,0.35)' }}>
+          <span className="text-[12px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.35)' }}>
             / 20
           </span>
         </div>
@@ -113,7 +113,7 @@ export default function StationCard({ reduced }) {
             </button>
           );
         })}
-        <div className="absolute left-4 top-4 rounded-full px-3 py-1 font-mono text-[9.5px] uppercase tracking-[0.2em] backdrop-blur-md" style={{ background: 'rgba(11,15,14,0.6)', color: 'rgba(247,244,238,0.8)' }}>
+        <div className="absolute left-4 top-4 rounded-full px-3 py-1 text-[11.5px] tracking-normal backdrop-blur-md font-medium" style={{ background: 'rgba(11,15,14,0.6)', color: 'rgba(247,244,238,0.8)' }}>
           Real cadaveric tissue
         </div>
       </div>
@@ -127,11 +127,11 @@ export default function StationCard({ reduced }) {
             {reduced ? 'Name the structure at point 2' : typed}
             <span className="ml-0.5 inline-block h-4 w-[2px] translate-y-[3px] animate-pulse" style={{ background: '#0f766e' }} />
           </span>
-          <span className="hidden font-mono text-[9.5px] uppercase tracking-[0.18em] sm:inline" style={{ color: 'rgba(20,32,29,0.4)' }}>
+          <span className="hidden text-[11.5px] tracking-normal sm:inline font-medium" style={{ color: 'rgba(20,32,29,0.4)' }}>
             Enter ↵
           </span>
         </div>
-        <div className="flex items-center justify-between font-mono text-[9.5px] uppercase tracking-[0.18em]" style={{ color: 'rgba(20,32,29,0.45)' }}>
+        <div className="flex items-center justify-between text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.45)' }}>
           <span>{HERO_PLATE.region} · {HERO_PLATE.caption}</span>
           <span className="hidden sm:inline">Bell in {reduced ? STATION_SECONDS : seconds}s</span>
         </div>

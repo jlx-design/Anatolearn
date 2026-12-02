@@ -160,7 +160,7 @@ export default function AiTutor() {
               ))
             )}
             {sending ? (
-              <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+              <div className="flex items-center gap-2 text-[12px] tracking-normal text-muted-foreground font-medium">
                 <span className="h-3 w-3 animate-spin rounded-full border border-border border-t-primary" />
                 Consulting the approved notes
               </div>
@@ -209,7 +209,7 @@ export default function AiTutor() {
                 <span className="hidden sm:inline">Ask</span>
               </Button>
             </div>
-            <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+            <p className="mt-2 text-[11px] tracking-normal text-muted-foreground font-medium">
               Verify against your approved lecture notes before examination use
             </p>
           </div>

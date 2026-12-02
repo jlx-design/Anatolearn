@@ -4,6 +4,18 @@ import { supabase } from '@/api/supabaseClient';
 
 const AuthContext = createContext();
 
+// Counts the student as active today (one database call per browser tab per day) for the admin analytics.
+function recordVisit() {
+  const key = `anatolearn.visit.${new Date().toISOString().slice(0, 10)}`;
+  try {
+    if (sessionStorage.getItem(key)) return;
+    sessionStorage.setItem(key, '1');
+  } catch {
+    /* storage unavailable: still record */
+  }
+  supabase.rpc('touch_activity').then(() => {}, () => {});
+}
+
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -22,6 +34,7 @@ export const AuthProvider = ({ children }) => {
         const currentUser = await base44.auth.me();
         setUser(currentUser);
         setIsAuthenticated(true);
+        recordVisit();
       }
       setAuthError(null);
     } catch (error) {

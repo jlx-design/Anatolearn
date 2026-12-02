@@ -140,7 +140,7 @@ export default function Results({ responses, total, images, title, mode, region,
       ) : null}
 
       {save.state === 'saved' ? (
-        <p className="mt-3 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+        <p className="mt-3 flex items-center gap-1.5 text-[12px] tracking-normal text-muted-foreground font-medium">
           <FileCheck2 className="h-3 w-3 text-primary" /> Saved to your progress
         </p>
       ) : null}
@@ -180,7 +180,7 @@ export default function Results({ responses, total, images, title, mode, region,
                   ) : (
                     <X className={`h-3.5 w-3.5 ${VERDICT_STYLE[verdict]}`} />
                   )}
-                  <span className={`font-mono text-[9.5px] uppercase tracking-[0.12em] ${VERDICT_STYLE[verdict]}`}>
+                  <span className={`text-[11.5px] tracking-normal ${VERDICT_STYLE[verdict]} font-medium`}>
                     Station {i + 1} · #{r.key.number} · {VERDICT_LABEL[verdict]}
                   </span>
                 </div>

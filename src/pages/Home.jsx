@@ -102,7 +102,7 @@ export default function Home() {
               </Link>
             </Button>
           </div>
-          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[12px] tracking-normal text-muted-foreground font-medium">
             <span>{data.totalImages} specimen plates</span>
             <span>·</span>
             <span>8 anatomical regions</span>
@@ -118,9 +118,9 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-4">
                 <div className="min-w-0">
-                  <p className="font-mono text-[9.5px] uppercase tracking-[0.18em] text-white/70">Latest specimen</p>
+                  <p className="text-[11.5px] tracking-normal text-white/70 font-medium">Latest specimen</p>
                   <p className="mt-1 truncate text-[14px] font-medium text-white">{hero.title}</p>
-                  <p className="mt-0.5 font-mono text-[9.5px] uppercase tracking-[0.14em] text-white/60">{regionName(hero.region)}</p>
+                  <p className="mt-0.5 text-[11.5px] tracking-normal text-white/60 font-medium">{regionName(hero.region)}</p>
                 </div>
                 <Button asChild size="sm" variant="secondary" className="h-8 shrink-0">
                   <Link to={`/library/${hero.id}`}>Open</Link>
@@ -131,7 +131,7 @@ export default function Home() {
             <div className="specimen-plate absolute inset-0 grid place-items-center p-8 text-center">
               <div>
                 <Images className="mx-auto h-5 w-5 text-white/40" />
-                <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.18em] text-white/50">Awaiting the first specimen</p>
+                <p className="mt-3 text-[12px] tracking-normal text-white/50 font-medium">Awaiting the first specimen</p>
                 <p className="mx-auto mt-2 max-w-[220px] text-[12px] leading-relaxed text-white/40">
                   Anatomical plates and cadaveric photographs appear here once uploaded by the administrator.
                 </p>
@@ -201,7 +201,7 @@ export default function Home() {
                 <p className="text-[13px] font-medium leading-snug">{region.name}</p>
                 <ArrowRight className="h-3.5 w-3.5 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
               </div>
-              <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+              <p className="mt-6 text-[12px] tracking-normal text-muted-foreground font-medium">
                 {data.counts[region.id] || 0} plate{(data.counts[region.id] || 0) === 1 ? '' : 's'}
               </p>
             </Link>
@@ -221,7 +221,7 @@ export default function Home() {
                 <Link key={exam.id} to={`/exam/${exam.id}`} className="flex items-center justify-between gap-4 p-4 transition-colors hover:bg-secondary/50">
                   <div className="min-w-0">
                     <p className="truncate text-[13.5px] font-medium">{exam.title}</p>
-                    <p className="mt-0.5 font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+                    <p className="mt-0.5 text-[11.5px] tracking-normal text-muted-foreground font-medium">
                       {modeName(exam.mode)} · {exam.question_count || 0} questions · {regionName(exam.region)}
                     </p>
                   </div>
@@ -264,7 +264,7 @@ export default function Home() {
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[12.5px] font-medium">{attempt.exam_title}</p>
-                    <p className="mt-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+                    <p className="mt-0.5 text-[11px] tracking-normal text-muted-foreground font-medium">
                       {modeName(attempt.mode)} · {attempt.correct_count || 0}/{attempt.question_count || 0} correct
                     </p>
                   </div>

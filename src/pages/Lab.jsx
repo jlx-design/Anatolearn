@@ -68,7 +68,7 @@ export default function Lab() {
                     <Link to={`/library/${image.id}`} className="block">
                       <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                         <Image src={image.file_url} alt={image.title} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-                        <span className="absolute bottom-2 left-2 rounded bg-black/60 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-white/90 backdrop-blur">
+                        <span className="absolute bottom-2 left-2 rounded bg-black/60 px-2 py-1 text-[11px] tracking-normal text-white/90 backdrop-blur font-medium">
                           {image.pin_count} pins
                         </span>
                       </div>
@@ -106,7 +106,7 @@ export default function Lab() {
         </p>
       ) : null}
       {!images.length && !loading ? (
-        <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+        <p className="mt-6 text-[12px] tracking-normal text-muted-foreground font-medium">
           Regions: {REGIONS.map((region) => region.name).join(' · ')}
         </p>
       ) : null}

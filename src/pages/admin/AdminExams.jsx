@@ -131,13 +131,13 @@ export default function AdminExams() {
               <div className="flex-1 p-4">
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-1.5">
-                    <Badge variant="secondary" className="font-mono text-[8.5px] uppercase tracking-[0.12em]">{modeName(exam.mode)}</Badge>
-                    <Badge variant="outline" className="font-mono text-[8.5px] uppercase tracking-[0.12em]">{exam.status}</Badge>
+                    <Badge variant="secondary" className="text-[11px] tracking-normal font-medium">{modeName(exam.mode)}</Badge>
+                    <Badge variant="outline" className="text-[11px] tracking-normal font-medium">{exam.status}</Badge>
                   </div>
                   <Switch checked={exam.status === 'published'} onCheckedChange={() => toggleStatus(exam)} aria-label="Publish paper" />
                 </div>
                 <h3 className="mt-2.5 text-[14px] font-semibold leading-snug">{exam.title}</h3>
-                <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                <p className="mt-1 text-[11px] tracking-normal text-muted-foreground font-medium">
                   {regionName(exam.region)} · {exam.question_count || 0} questions · {exam.duration_minutes ? `${exam.duration_minutes} min` : 'untimed'}
                 </p>
                 {exam.description ? <p className="mt-2 line-clamp-2 text-[12px] leading-relaxed text-muted-foreground">{exam.description}</p> : null}
@@ -208,7 +208,7 @@ export default function AdminExams() {
             <div className="sm:col-span-2">
               <div className="flex items-center justify-between">
                 <Label className="eyebrow">Specimens in this paper</Label>
-                <span className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">
+                <span className="text-[11.5px] tracking-normal text-muted-foreground font-medium">
                   {selectedImages.reduce((sum, image) => sum + (image.pin_count || 0), 0)} approved pins
                 </span>
               </div>

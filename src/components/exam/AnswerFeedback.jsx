@@ -41,21 +41,21 @@ export default function AnswerFeedback({ result, correctAnswer }) {
       <div className="flex items-center gap-2">
         <Icon className={cn('h-4 w-4 shrink-0', tone.iconClass)} />
         <p className={cn('text-[12.5px] font-semibold', tone.titleClass)}>{tone.title}</p>
-        <span className="ml-auto font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">
+        <span className="ml-auto text-[11.5px] tracking-normal text-muted-foreground font-medium">
           {result.marks}/{result.max_marks} mark{Number(result.max_marks) === 1 ? '' : 's'}
         </span>
       </div>
 
       {correctAnswer ? (
         <p className="mt-1.5 text-[13px] leading-snug">
-          <span className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">Answer · </span>
+          <span className="text-[11.5px] tracking-normal text-muted-foreground font-medium">Answer · </span>
           <span className="font-medium">{correctAnswer}</span>
         </p>
       ) : null}
 
       {sections.map((section) => (
         <div key={section.label} className="mt-2">
-          <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">{section.label}</p>
+          <p className="text-[11px] tracking-normal text-muted-foreground font-medium">{section.label}</p>
           <p className="mt-0.5 text-[12.5px] leading-relaxed text-foreground/85">{section.body}</p>
         </div>
       ))}

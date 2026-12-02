@@ -171,18 +171,9 @@ export const SURFACES = [
 
 export const TYPE_STYLES = [
   { id: 'inter', name: 'Inter', heading: "'Inter', ui-sans-serif, system-ui, sans-serif", body: "'Inter', ui-sans-serif, system-ui, sans-serif" },
-  { id: 'grotesk', name: 'Space Grotesk', heading: "'Space Grotesk', 'Inter', ui-sans-serif, sans-serif", body: "'Inter', ui-sans-serif, system-ui, sans-serif" },
-  { id: 'lora', name: 'Lora', heading: "'Lora', Georgia, 'Times New Roman', serif", body: "'Inter', ui-sans-serif, system-ui, sans-serif" },
   { id: 'plex', name: 'IBM Plex Sans', heading: "'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif", body: "'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif" },
-  ...[
-    ['manrope', 'Manrope'], ['dm-sans', 'DM Sans'], ['roboto', 'Roboto'],
-    ['open-sans', 'Open Sans'], ['source-sans', 'Source Sans 3'],
-    ['montserrat', 'Montserrat'], ['nunito', 'Nunito Sans'],
-    ['proxima', 'Proxima Nova'], ['helvetica', 'Helvetica'],
-  ].map(([id, name]) => ({ id, name, heading: `'${name}', ui-sans-serif, system-ui, sans-serif`, body: `'${name}', ui-sans-serif, system-ui, sans-serif` })),
-  { id: 'merriweather', name: 'Merriweather', heading: "'Merriweather', Georgia, serif", body: "'Source Sans 3', ui-sans-serif, system-ui, sans-serif" },
-  { id: 'recoleta', name: 'Recoleta', heading: "'Recoleta', Georgia, serif", body: "'Manrope', ui-sans-serif, system-ui, sans-serif" },
-  { id: 'typewriter', name: 'American Typewriter', heading: "'American Typewriter', Georgia, serif", body: "'American Typewriter', Georgia, serif" },
+  { id: 'source-sans', name: 'Source Sans 3', heading: "'Source Sans 3', ui-sans-serif, system-ui, sans-serif", body: "'Source Sans 3', ui-sans-serif, system-ui, sans-serif" },
+  { id: 'lora', name: 'Lora (reading)', heading: "'Lora', Georgia, serif", body: "'Inter', ui-sans-serif, system-ui, sans-serif" },
 ];
 
 export const NAV_STYLES = [

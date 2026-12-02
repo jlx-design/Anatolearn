@@ -217,7 +217,7 @@ export default function AdminImports() {
 
       {searched ? (
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+          <p className="text-[12px] tracking-normal text-muted-foreground font-medium">
             {results.length} results · {selected.length} selected
           </p>
           <Button

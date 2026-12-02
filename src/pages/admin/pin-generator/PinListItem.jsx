@@ -23,13 +23,13 @@ export default function PinListItem({ pin, index, active, identifyingId, onToggl
         </span>
         <span className="min-w-0 flex-1">
           <span className="block truncate text-[13px] font-medium">{pin.structure || 'Unnamed structure'}</span>
-          <span className="mt-0.5 block font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+          <span className="mt-0.5 block text-[11px] tracking-normal text-muted-foreground font-medium">
             {pin.category || 'Other'}
             {pin.confidence != null ? ` · ${Math.round(pin.confidence * 100)}% confidence` : ''}
           </span>
         </span>
         {pin.needs_review ? (
-          <Badge variant="outline" className="shrink-0 border-amber-500/40 font-mono text-[8.5px] uppercase tracking-[0.12em] text-amber-600 dark:text-amber-400">
+          <Badge variant="outline" className="shrink-0 border-amber-500/40 text-[11px] tracking-normal text-amber-600 dark:text-amber-400 font-medium">
             review
           </Badge>
         ) : null}
@@ -75,7 +75,7 @@ export default function PinListItem({ pin, index, active, identifyingId, onToggl
               {identifyingId === id ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Crosshair className="h-3.5 w-3.5" />}
               {identifyingId === id ? 'Reading the point…' : 'Identify structure at this point'}
             </Button>
-            <p className="mt-1.5 font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+            <p className="mt-1.5 text-[11px] tracking-normal text-muted-foreground font-medium">
               Crops the original photograph at x {Math.round((pin.x || 0) * 100)}% · y {Math.round((pin.y || 0) * 100)}%
             </p>
             {pin.observations ? (

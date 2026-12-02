@@ -282,7 +282,7 @@ export default function BrachialPlexus({ reducedMotion = false, className }) {
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full" style={{ background: PALETTE[active.group] }} />
               <p className="text-[12.5px] font-medium text-white">{active.label}</p>
-              <span className="font-mono text-[8.5px] uppercase tracking-[0.16em] text-white/45">
+              <span className="text-[11px] tracking-normal text-white/45 font-medium">
                 {GROUPS.find((group) => group.id === active.group)?.label}
               </span>
             </div>
@@ -290,7 +290,7 @@ export default function BrachialPlexus({ reducedMotion = false, className }) {
           </>
         ) : (
           <div className="flex h-[46px] items-center">
-            <p className="font-mono text-[9.5px] uppercase tracking-[0.16em] text-white/45">
+            <p className="text-[11.5px] tracking-normal text-white/45 font-medium">
               Hover or tap a structure to reveal its name
             </p>
           </div>
@@ -299,7 +299,7 @@ export default function BrachialPlexus({ reducedMotion = false, className }) {
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-white/10 px-4 py-2.5">
         {GROUPS.map((group) => (
-          <span key={group.id} className="inline-flex items-center gap-1.5 font-mono text-[8.5px] uppercase tracking-[0.14em] text-white/50">
+          <span key={group.id} className="inline-flex items-center gap-1.5 text-[11px] tracking-normal text-white/50 font-medium">
             <span className="h-1.5 w-1.5 rounded-full" style={{ background: PALETTE[group.id] }} />
             {group.label}
           </span>

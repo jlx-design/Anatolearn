@@ -40,7 +40,7 @@ export default function Logo({ size = 'md', withWordmark = false, className, wor
       {withWordmark ? (
         <span className={cn('leading-tight', wordmarkClassName)}>
           <span className="block font-heading text-[13.5px] font-semibold tracking-tight">{BRAND_NAME}</span>
-          <span className="block font-mono text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Applied anatomy</span>
+          <span className="block text-[11px] tracking-normal text-muted-foreground font-medium">Applied anatomy</span>
         </span>
       ) : null}
     </span>

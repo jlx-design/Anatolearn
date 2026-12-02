@@ -219,7 +219,7 @@ export default function Steeplechase() {
         </div>
 
         <div className="flex flex-col gap-3 border-t border-border pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+          <p className="text-[12px] tracking-normal text-muted-foreground font-medium">
             {Math.min(count, pool.length)} stations · about {Math.ceil((Math.min(count, pool.length) * seconds) / 60)} min
           </p>
           <Button onClick={start} disabled={!pool.length} className="gap-2">

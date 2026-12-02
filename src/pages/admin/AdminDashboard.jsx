@@ -165,7 +165,7 @@ export default function AdminDashboard() {
               <div key={attempt.id} className="flex items-center justify-between gap-3 px-4 py-3">
                 <div className="min-w-0">
                   <p className="truncate text-[12.5px] font-medium">{attempt.exam_title}</p>
-                  <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                  <p className="text-[11px] tracking-normal text-muted-foreground font-medium">
                     {formatDate(attempt.submitted_at)} · {attempt.question_count || 0} questions
                   </p>
                 </div>

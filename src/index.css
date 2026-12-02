@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Merriweather:wght@400;700&family=Montserrat:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Source+Sans+3:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap');
 
 
 @tailwind base;
@@ -35,7 +35,7 @@
     --font-heading: 'Inter', ui-sans-serif, system-ui, sans-serif;
     --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
     --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
-    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-mono: 'Inter', ui-sans-serif, system-ui, sans-serif;
     --sidebar-background: 0 0% 100%;
     --sidebar-foreground: 216 30% 22%;
     --sidebar-primary: 190 94% 23%;
@@ -121,7 +121,12 @@
 
 @layer components {
   .eyebrow {
-    @apply font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground;
+    @apply text-[12px] font-medium text-muted-foreground;
+  }
+
+  /* Numbers (timers, scores) line up neatly without a typewriter look. */
+  .font-mono {
+    font-variant-numeric: tabular-nums;
   }
 
   .panel {
@@ -213,4 +218,22 @@ body {
   overflow-x: clip;
   overscroll-behavior-x: none;
   max-width: 100%;
+}
+
+/* App-like screen: no double-tap zoom, and no automatic zoom when a text box is tapped
+   (iPhone zooms in on any input whose text is smaller than 16px). Specimen images keep
+   their own pinch-zoom inside the viewer. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  touch-action: manipulation;
+}
+@media (max-width: 1024px) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
 }

@@ -240,7 +240,7 @@ export default function ExamRunner() {
               </div>
             ) : null}
             <div className="hidden items-center gap-2 rounded-md border border-border bg-card px-2.5 py-1.5 sm:flex">
-              <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground">Answered</span>
+              <span className="text-[12px] tracking-normal text-muted-foreground font-medium">Answered</span>
               <span className="font-mono text-[12px] tabular-nums">{answeredCount}/{total}</span>
             </div>
             <Button size="sm" className="h-9 gap-1.5" onClick={() => setConfirmOpen(true)} disabled={submitting}>
@@ -263,9 +263,9 @@ export default function ExamRunner() {
                     setStationIndex(index);
                     setActivePinId(null);
                   }}
-                  className={`shrink-0 rounded border px-2.5 py-1.5 font-mono text-[9.5px] uppercase tracking-[0.12em] transition-colors ${
+                  className={`shrink-0 rounded border px-2.5 py-1.5 text-[11.5px] tracking-normal transition-colors ${
                     index === stationIndex ? 'border-primary/40 bg-accent text-accent-foreground' : 'border-border text-muted-foreground hover:text-foreground'
-                  }`}
+                  } font-medium`}
                 >
                   Station {index + 1}
                 </button>
@@ -287,7 +287,7 @@ export default function ExamRunner() {
             }
             className="max-h-[62vh] overflow-hidden"
           />
-          <div className="mt-2 flex items-center justify-between font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+          <div className="mt-2 flex items-center justify-between text-[11.5px] tracking-normal text-muted-foreground font-medium">
             <span>{station.image.title}</span>
             <span>{station.pins.length} points</span>
           </div>
@@ -312,7 +312,7 @@ export default function ExamRunner() {
               <p className="eyebrow">
                 {isPractice ? 'Practice' : 'Answer sheet'} · station {stationIndex + 1}
               </p>
-              <Badge variant="outline" className="font-mono text-[9px] uppercase tracking-[0.12em]">
+              <Badge variant="outline" className="text-[11px] tracking-normal font-medium">
                 {station.pins.reduce((sum, pin) => sum + (pin.marks || 1), 0)} marks
               </Badge>
             </div>
@@ -378,7 +378,7 @@ export default function ExamRunner() {
           <Button className="h-10 w-full gap-2" onClick={() => setConfirmOpen(true)} disabled={submitting}>
             <CheckCircle2 className="h-4 w-4" /> {submitting ? 'Marking your answers…' : 'Submit and mark paper'}
           </Button>
-          <p className="text-center font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+          <p className="text-center text-[11px] tracking-normal text-muted-foreground font-medium">
             Marked against the approved answer key
           </p>
         </div>

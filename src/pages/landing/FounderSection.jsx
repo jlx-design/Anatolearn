@@ -12,8 +12,8 @@ export default function FounderSection({ reduced }) {
           <Logo size="xl" />
           <div>
             <p className="text-[15px] font-medium">{OWNER_NAME}</p>
-            <p className="mt-1 font-mono text-[9.5px] uppercase tracking-[0.18em]" style={{ color: 'rgba(20,32,29,0.5)' }}>{OWNER_ROLE}</p>
-            <p className="mt-1 inline-flex items-center gap-1.5 font-mono text-[9.5px] uppercase tracking-[0.18em]" style={{ color: 'rgba(20,32,29,0.5)' }}>
+            <p className="mt-1 text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.5)' }}>{OWNER_ROLE}</p>
+            <p className="mt-1 inline-flex items-center gap-1.5 text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.5)' }}>
               <GraduationCap className="h-3 w-3" /> {OWNER_AFFILIATION}
             </p>
           </div>
@@ -24,7 +24,7 @@ export default function FounderSection({ reduced }) {
           </p>
         </blockquote>
         <div className="lg:col-span-2" style={{ borderTop: '1px solid rgba(20,32,29,0.1)', paddingTop: 28 }}>
-          <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-teal-700/80">About the author</p>
+          <p className="text-[12px] tracking-normal text-teal-700/80 font-medium">About the author</p>
           <p className="mt-3 max-w-[72ch] text-[15px] leading-[1.75]" style={{ color: 'rgba(20,32,29,0.78)' }}>
             <span className="font-medium" style={{ color: '#14201d' }}>Joshua Likem Nyoape</span> is a student at the University of Ghana
             and the founder of JLn Organization. He designed and built JLn Anatolearn to close the gap between reading anatomy and

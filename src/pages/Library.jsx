@@ -185,7 +185,7 @@ export default function Library() {
 
         <TabsContent value="specimens">
           {!loading ? (
-            <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="mb-3 text-[12px] tracking-normal text-muted-foreground font-medium">
               {filteredImages.length} specimen{filteredImages.length === 1 ? '' : 's'} · {keyedTotal} keyed for practice
             </p>
           ) : null}
@@ -208,11 +208,11 @@ export default function Library() {
                           alt={image.title}
                           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                         />
-                        <span className="absolute left-2.5 top-2.5 rounded bg-black/60 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.16em] text-white/90 backdrop-blur">
+                        <span className="absolute left-2.5 top-2.5 rounded bg-black/60 px-2 py-1 text-[11px] tracking-normal text-white/90 backdrop-blur font-medium">
                           {regionName(image.region)}
                         </span>
                         {keyed ? (
-                          <span className="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1 rounded bg-primary px-2 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-primary-foreground">
+                          <span className="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1 rounded bg-primary px-2 py-1 text-[11px] tracking-normal text-primary-foreground font-medium">
                             <Timer className="h-3 w-3" /> Keyed · {keyed} structures
                           </span>
                         ) : null}
@@ -260,7 +260,7 @@ export default function Library() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[13.5px] font-medium">{note.title}</p>
-                    <p className="mt-0.5 truncate font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+                    <p className="mt-0.5 truncate text-[11.5px] tracking-normal text-muted-foreground font-medium">
                       {[note.course, regionName(note.region), note.level].filter(Boolean).join(' · ')}
                     </p>
                   </div>

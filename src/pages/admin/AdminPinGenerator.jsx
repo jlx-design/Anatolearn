@@ -234,7 +234,7 @@ export default function AdminPinGenerator() {
                   onActivate={setActiveId}
                 />
                 <div className="mt-2 flex items-center justify-between">
-                  <p className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+                  <p className="text-[11.5px] tracking-normal text-muted-foreground font-medium">
                     {pins.length} pins · {pins.filter((pin) => pin.status !== 'draft').length} approved
                   </p>
                   <div className="flex items-center gap-2">

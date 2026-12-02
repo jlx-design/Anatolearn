@@ -27,14 +27,14 @@ export default function ImportCandidateCard({ candidate, selected, onToggle }) {
         )}
         <span
           className={cn(
-            'absolute left-2 top-2 rounded px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em]',
+            'absolute left-2 top-2 rounded px-1.5 py-0.5 text-[11px] font-medium',
             cleared ? 'bg-emerald-600 text-white' : 'bg-amber-500 text-black',
           )}
         >
           {cleared ? 'Licence cleared' : 'Review licence'}
         </span>
         {locked ? (
-          <span className="absolute right-2 top-2 rounded bg-black/70 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-[0.12em] text-white">
+          <span className="absolute right-2 top-2 rounded bg-black/70 px-1.5 py-0.5 text-[11px] tracking-normal text-white font-medium">
             In library
           </span>
         ) : (
@@ -50,7 +50,7 @@ export default function ImportCandidateCard({ candidate, selected, onToggle }) {
       </div>
       <div className="p-3">
         <p className="line-clamp-2 text-[12.5px] font-medium leading-snug">{candidate.title}</p>
-        <p className="mt-1 truncate font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+        <p className="mt-1 truncate text-[11px] tracking-normal text-muted-foreground font-medium">
           {candidate.license_name || 'Licence unknown'}
         </p>
         {candidate.creator ? (

@@ -108,7 +108,7 @@ export default function PinEditor({ src, pins, onChange, activeId, onActivate })
           );
         })}
       </div>
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[10px] uppercase tracking-[0.12em] text-muted-foreground">
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[12px] tracking-normal text-muted-foreground font-medium">
         <span className="inline-flex items-center gap-1.5"><Plus className="h-3 w-3" /> Click specimen to add a pin</span>
         <span className="inline-flex items-center gap-1.5"><Move className="h-3 w-3" /> Drag a pin to reposition</span>
       </div>

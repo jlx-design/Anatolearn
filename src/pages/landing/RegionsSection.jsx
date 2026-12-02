@@ -7,7 +7,7 @@ export default function RegionsSection({ user, reduced, regions }) {
   return (
     <section className="mx-auto w-full max-w-[1240px] px-5 pb-24 sm:px-8">
       <Reveal reduced={reduced}>
-        <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-teal-700/80">Index of regions</p>
+        <p className="text-[12px] tracking-normal text-teal-700/80 font-medium">Index of regions</p>
       </Reveal>
       <ol className="mt-6" style={{ borderTop: '1px solid rgba(20,32,29,0.12)' }}>
         {regions.map((region, index) => (

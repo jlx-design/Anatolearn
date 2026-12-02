@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import {
-  BookOpen, Brain, ClipboardList, Flag, Globe, Home, Images, LayoutDashboard, LineChart,
+  Activity, BookOpen, Brain, ClipboardList, Flag, Globe, Home, Images, LayoutDashboard, LineChart,
   ListChecks, LogOut, Menu, Microscope, Palette, Settings, ShieldCheck, Timer, User, Users,
 } from 'lucide-react';
 import Logo from '@/components/brand/Logo';
@@ -33,6 +33,7 @@ const ADMIN_NAV = [
   { to: '/admin/questions', label: 'Question bank', icon: ListChecks },
   { to: '/admin/stations', label: 'Station bank', icon: Flag },
   { to: '/admin/exams', label: 'Practical exams', icon: ClipboardList },
+  { to: '/admin/analytics', label: 'Usage analytics', icon: Activity },
   { to: '/admin/students', label: 'Student analytics', icon: Users },
   { to: '/admin/settings', label: 'Settings', icon: Settings },
 ];
@@ -66,7 +67,7 @@ function NavItem({ item, onNavigate }) {
           <Icon className={cn('h-[15px] w-[15px]', isActive ? 'text-primary' : 'text-muted-foreground group-hover:text-foreground')} strokeWidth={1.75} />
           <span className="truncate">{item.label}</span>
           {item.badge ? (
-            <span className="ml-auto rounded-full bg-primary/12 px-1.5 py-px font-mono text-[8.5px] uppercase tracking-[0.12em] text-primary">
+            <span className="ml-auto rounded-full bg-primary/12 px-1.5 py-px text-[11px] tracking-normal text-primary font-medium">
               {item.badge}
             </span>
           ) : null}
@@ -82,7 +83,7 @@ function Brand({ compact = false }) {
       <Logo size="sm" />
       <div className={cn('leading-tight', compact && 'hidden sm:block')}>
         <p className="font-heading text-[13.5px] font-semibold tracking-tight">{compact ? BRAND_SHORT_NAME : BRAND_NAME}</p>
-        <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-muted-foreground">Applied anatomy</p>
+        <p className="text-[11px] tracking-normal text-muted-foreground font-medium">Applied anatomy</p>
       </div>
     </div>
   );
@@ -105,7 +106,7 @@ function UserCard({ user, onSignOut }) {
         </div>
         <div className="min-w-0 flex-1">
           <p className="truncate text-[12.5px] font-medium">{user?.full_name || 'Student'}</p>
-          <p className="truncate font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">{user?.role || 'learner'}</p>
+          <p className="truncate text-[11.5px] tracking-normal text-muted-foreground font-medium">{user?.role || 'learner'}</p>
         </div>
         <Button variant="ghost" size="icon" className="h-8 w-8 text-muted-foreground hover:text-foreground" onClick={onSignOut} aria-label="Sign out">
           <LogOut className="h-4 w-4" />
@@ -191,7 +192,7 @@ export default function AppLayout() {
             </Sheet>
             <Brand compact />
           </div>
-          <p className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground lg:block">
+          <p className="hidden text-[12px] tracking-normal text-muted-foreground lg:block font-medium">
             {BRAND_TAGLINE}
           </p>
           <div className="flex items-center gap-1">

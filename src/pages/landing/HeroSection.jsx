@@ -18,7 +18,7 @@ export default function HeroSection({ user, reduced, counts, startHref, regions 
           initial={reduced ? false : { opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.22em]"
+          className="inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-[12px] tracking-normal font-medium"
           style={{ border: '1px solid rgba(15,118,110,0.28)', color: '#0f766e', background: 'rgba(15,118,110,0.06)' }}
         >
           <span className="h-1.5 w-1.5 rounded-full bg-teal-600" /> Anatomy spotter · steeplechase trainer
@@ -37,7 +37,7 @@ export default function HeroSection({ user, reduced, counts, startHref, regions 
             </motion.span>
           ))}
           <motion.span
-            className="block italic"
+            className="block"
             style={{ color: '#0f766e' }}
             initial={reduced ? false : { opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
@@ -90,7 +90,7 @@ export default function HeroSection({ user, reduced, counts, startHref, regions 
         >
           {stats.map((stat, index) => (
             <div key={stat.label} className="pt-5" style={index ? { borderLeft: '1px solid rgba(20,32,29,0.12)', paddingLeft: 20 } : undefined}>
-              <dt className="font-mono text-[9.5px] uppercase tracking-[0.2em]" style={{ color: 'rgba(20,32,29,0.45)' }}>{stat.label}</dt>
+              <dt className="text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.45)' }}>{stat.label}</dt>
               <dd className="mt-1.5 text-[30px] leading-none tabular-nums" style={SERIF}>{stat.value}</dd>
             </div>
           ))}
@@ -105,7 +105,7 @@ export default function HeroSection({ user, reduced, counts, startHref, regions 
       >
         <div className="absolute -inset-6 -z-10 rounded-[32px] bg-[radial-gradient(closest-side,rgba(15,118,110,0.12),transparent)] blur-2xl" />
         <StationCard reduced={reduced} />
-        <p className="mt-3 text-center font-mono text-[9px] uppercase tracking-[0.2em]" style={{ color: 'rgba(20,32,29,0.35)' }}>
+        <p className="mt-3 text-center text-[11px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.35)' }}>
           Bassett Collection · Stanford University · CC BY-SA 4.0
         </p>
       </motion.div>

@@ -70,7 +70,7 @@ export default function AttemptReview() {
       <button
         type="button"
         onClick={() => window.history.back()}
-        className="mb-4 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground hover:text-foreground"
+        className="mb-4 inline-flex items-center gap-1.5 text-[12px] tracking-normal text-muted-foreground hover:text-foreground font-medium"
       >
         <ArrowLeft className="h-3 w-3" /> Back
       </button>
@@ -81,7 +81,7 @@ export default function AttemptReview() {
             <div className="relative grid h-24 w-24 place-items-center rounded-full border border-border bg-secondary">
               <div className="text-center">
                 <p className="font-heading text-[26px] font-semibold leading-none tabular-nums">{percentage}%</p>
-                <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">score</p>
+                <p className="mt-1 text-[11px] tracking-normal text-muted-foreground font-medium">score</p>
               </div>
             </div>
             <div className="sm:hidden">
@@ -95,20 +95,20 @@ export default function AttemptReview() {
               <h1 className="mt-1 text-[21px] font-semibold tracking-[-0.02em]">{attempt.exam_title}</h1>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
-              <Badge variant="outline" className="font-mono text-[9.5px] uppercase tracking-[0.12em]">
+              <Badge variant="outline" className="text-[11.5px] tracking-normal font-medium">
                 {attempt.score} / {attempt.total_marks} marks
               </Badge>
-              <Badge variant="outline" className="font-mono text-[9.5px] uppercase tracking-[0.12em]">
+              <Badge variant="outline" className="text-[11.5px] tracking-normal font-medium">
                 {attempt.correct_count || 0} correct
               </Badge>
-              <Badge variant="outline" className="font-mono text-[9.5px] uppercase tracking-[0.12em]">
+              <Badge variant="outline" className="text-[11.5px] tracking-normal font-medium">
                 {attempt.partial_count || 0} partial
               </Badge>
-              <Badge variant="outline" className="font-mono text-[9.5px] uppercase tracking-[0.12em]">
+              <Badge variant="outline" className="text-[11.5px] tracking-normal font-medium">
                 {attempt.incorrect_count || 0} incorrect
               </Badge>
               {attempt.duration_seconds ? (
-                <Badge variant="outline" className="font-mono text-[9.5px] uppercase tracking-[0.12em]">
+                <Badge variant="outline" className="text-[11.5px] tracking-normal font-medium">
                   {formatDuration(attempt.duration_seconds)}
                 </Badge>
               ) : null}
@@ -155,12 +155,12 @@ export default function AttemptReview() {
                   </span>
                   <div className="min-w-0">
                     <p className="text-[13px] font-medium leading-snug">{answer.prompt}</p>
-                    <p className="mt-0.5 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+                    <p className="mt-0.5 text-[11px] tracking-normal text-muted-foreground font-medium">
                       {answer.image_title || regionName(answer.region)}
                     </p>
                   </div>
                 </div>
-                <span className={`inline-flex items-center gap-1.5 rounded border px-2 py-1 font-mono text-[9px] uppercase tracking-[0.12em] ${verdict.className}`}>
+                <span className={`inline-flex items-center gap-1.5 rounded border px-2 py-1 text-[11px] tracking-normal ${verdict.className} font-medium`}>
                   <Icon className="h-3 w-3" /> {verdict.label}
                 </span>
               </div>
@@ -195,10 +195,10 @@ export default function AttemptReview() {
               ) : null}
 
               <div className="flex items-center justify-between border-t border-border px-4 py-2.5">
-                <span className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">
+                <span className="text-[11.5px] tracking-normal text-muted-foreground font-medium">
                   {answer.marks_awarded} / {answer.max_marks} marks
                 </span>
-                <Link to={`/library/${answer.image_id}`} className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-primary hover:underline">
+                <Link to={`/library/${answer.image_id}`} className="text-[11.5px] tracking-normal text-primary hover:underline font-medium">
                   Study this specimen
                 </Link>
               </div>

@@ -65,7 +65,7 @@ export default function ImageStudy() {
       <button
         type="button"
         onClick={() => navigate(-1)}
-        className="mb-4 inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground hover:text-foreground"
+        className="mb-4 inline-flex items-center gap-1.5 text-[12px] tracking-normal text-muted-foreground hover:text-foreground font-medium"
       >
         <ArrowLeft className="h-3 w-3" /> Library
       </button>
@@ -75,8 +75,8 @@ export default function ImageStudy() {
           <p className="eyebrow">{regionName(image.region)}{image.topic ? ` · ${image.topic}` : ''}</p>
           <h1 className="mt-1.5 text-[24px] font-semibold tracking-[-0.02em]">{image.title}</h1>
           <div className="mt-2 flex flex-wrap items-center gap-2">
-            <Badge variant="secondary" className="rounded font-mono text-[9.5px] uppercase tracking-[0.12em]">{image.category || 'Specimen'}</Badge>
-            <span className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">{pins.length} identification points</span>
+            <Badge variant="secondary" className="rounded text-[11.5px] tracking-normal font-medium">{image.category || 'Specimen'}</Badge>
+            <span className="text-[11.5px] tracking-normal text-muted-foreground font-medium">{pins.length} identification points</span>
           </div>
         </div>
         <Button asChild className="gap-2">
@@ -95,7 +95,7 @@ export default function ImageStudy() {
             activePinId={selectedId}
             onPinClick={(pin) => setSelectedId(pin.id)}
           />
-          <p className="mt-2 font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+          <p className="mt-2 text-[11.5px] tracking-normal text-muted-foreground font-medium">
             Drag to pan · scroll or pinch to zoom · tap a pin for its anatomy
           </p>
         </div>
@@ -109,7 +109,7 @@ export default function ImageStudy() {
                 </span>
                 <div className="min-w-0">
                   <p className="truncate text-[14px] font-semibold leading-tight">{selected.structure}</p>
-                  <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">{selected.category || 'Structure'}</p>
+                  <p className="text-[11px] tracking-normal text-muted-foreground font-medium">{selected.category || 'Structure'}</p>
                 </div>
               </div>
               <div className="space-y-3.5 p-4 text-[12.5px] leading-relaxed">
@@ -203,7 +203,7 @@ export default function ImageStudy() {
                 <p className="mt-1 text-[11.5px] leading-relaxed text-muted-foreground">{image.attribution}</p>
               ) : null}
               {image.licence ? (
-                <p className="mt-1 font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">{image.licence}</p>
+                <p className="mt-1 text-[11.5px] tracking-normal text-muted-foreground font-medium">{image.licence}</p>
               ) : null}
             </div>
           ) : null}

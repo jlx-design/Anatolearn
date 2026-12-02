@@ -18,8 +18,8 @@ function PaperCard({ badge, region, title, description, questions, duration, to,
     <div className="flex flex-col rounded-lg border border-border bg-card">
       <div className="flex-1 p-5">
         <div className="flex items-center gap-2">
-          <Badge variant="secondary" className="rounded font-mono text-[9px] uppercase tracking-[0.14em]">{badge}</Badge>
-          <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">{region}</span>
+          <Badge variant="secondary" className="rounded text-[11px] tracking-normal font-medium">{badge}</Badge>
+          <span className="text-[11px] tracking-normal text-muted-foreground font-medium">{region}</span>
         </div>
         <h3 className="mt-3 text-[15px] font-semibold leading-snug">{title}</h3>
         {description ? <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-relaxed text-muted-foreground">{description}</p> : null}

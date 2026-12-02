@@ -55,7 +55,7 @@ export default function FeaturesSection({ reduced }) {
           <div className="mt-5 space-y-2.5">
             {[['Upper limb', 82], ['Thorax', 64], ['Neuro', 41]].map(([label, value]) => (
               <div key={label}>
-                <div className="flex justify-between font-mono text-[10px] uppercase tracking-[0.16em]" style={{ color: 'rgba(20,32,29,0.55)' }}>
+                <div className="flex justify-between text-[12px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.55)' }}>
                   <span>{label}</span><span>{value}%</span>
                 </div>
                 <div className="mt-1 h-1.5 overflow-hidden rounded-full" style={{ background: 'rgba(20,32,29,0.08)' }}>
@@ -71,7 +71,7 @@ export default function FeaturesSection({ reduced }) {
               </div>
             ))}
           </div>
-          <p className="mt-3 font-mono text-[9px] uppercase tracking-[0.18em]" style={{ color: 'rgba(20,32,29,0.35)' }}>Example progress view</p>
+          <p className="mt-3 text-[11px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.35)' }}>Example progress view</p>
         </Reveal>
 
         {FEATURE_CARDS.map((item, index) => {

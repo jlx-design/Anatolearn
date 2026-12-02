@@ -46,10 +46,10 @@ export default function SpecimenTeaser({ reducedMotion = false }) {
 
       <div className="w-full overflow-hidden rounded-xl border border-border bg-card">
         <div className="flex items-center justify-between border-b border-border px-4 py-2.5">
-          <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-muted-foreground">
+          <span className="text-[11px] tracking-normal text-muted-foreground font-medium">
             {demo.pins.length} numbered points
           </span>
-          <span className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.16em] text-primary">
+          <span className="inline-flex items-center gap-1.5 text-[11px] tracking-normal text-primary font-medium">
             <ScanEye className="h-3 w-3" /> Live identification
           </span>
         </div>
@@ -93,7 +93,7 @@ export default function SpecimenTeaser({ reducedMotion = false }) {
 
           <div className="absolute inset-x-3 bottom-3 flex items-end justify-between gap-3">
             <div className="rounded-md border border-white/15 bg-black/55 px-2.5 py-1.5 backdrop-blur-sm">
-              <p className="font-mono text-[8.5px] uppercase tracking-[0.16em] text-white/60">
+              <p className="text-[11px] tracking-normal text-white/60 font-medium">
                 {regionName(demo.image.region) || 'Specimen'}
               </p>
               <p className="mt-0.5 text-[12.5px] font-medium text-white">
@@ -101,20 +101,20 @@ export default function SpecimenTeaser({ reducedMotion = false }) {
               </p>
             </div>
             <div className="rounded-md border border-white/15 bg-black/55 px-2 py-1.5 text-right backdrop-blur-sm">
-              <p className="font-mono text-[8.5px] uppercase tracking-[0.16em] text-white/60">Answer key</p>
+              <p className="text-[11px] tracking-normal text-white/60 font-medium">Answer key</p>
               <p className="mt-0.5 font-mono text-[11px] text-teal-300">approved</p>
             </div>
           </div>
         </div>
 
         <div className="flex items-center justify-between gap-3 px-4 py-2.5">
-          <span className="truncate font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+          <span className="truncate text-[11px] tracking-normal text-muted-foreground font-medium">
             {demo.image.title}
           </span>
-          <span className="inline-flex shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+          <span className="inline-flex shrink-0 items-center gap-1.5 text-[11px] tracking-normal text-muted-foreground font-medium">
             <Crosshair className="h-3 w-3" /> Point-accurate
           </span>
-          <span className="hidden shrink-0 items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground sm:inline-flex">
+          <span className="hidden shrink-0 items-center gap-1.5 text-[11px] tracking-normal text-muted-foreground sm:inline-flex font-medium">
             <Layers className="h-3 w-3" /> Unlabelled
           </span>
         </div>

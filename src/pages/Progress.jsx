@@ -196,7 +196,7 @@ export default function Progress() {
                     <li key={item.structure} className="flex items-center justify-between gap-3 px-4 py-2.5">
                       <div className="min-w-0">
                         <p className="truncate text-[12.5px] font-medium">{item.structure}</p>
-                        <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">{regionName(item.region)}</p>
+                        <p className="text-[11px] tracking-normal text-muted-foreground font-medium">{regionName(item.region)}</p>
                       </div>
                       <span className="shrink-0 rounded border border-border px-1.5 py-0.5 font-mono text-[9.5px] text-muted-foreground">
                         {item.count}×
@@ -224,7 +224,7 @@ export default function Progress() {
           <div className="rounded-lg border border-border bg-card">
             <div className="flex items-center justify-between border-b border-border px-4 py-3">
               <p className="eyebrow">Examination history</p>
-              <span className="font-mono text-[9.5px] uppercase tracking-[0.12em] text-muted-foreground">{attempts.length} attempts</span>
+              <span className="text-[11.5px] tracking-normal text-muted-foreground font-medium">{attempts.length} attempts</span>
             </div>
             <div className="divide-y divide-border">
               {attempts.slice(0, 15).map((attempt) => (
@@ -236,7 +236,7 @@ export default function Progress() {
                   </span>
                   <div className="min-w-0 flex-1">
                     <p className="truncate text-[12.5px] font-medium">{attempt.exam_title}</p>
-                    <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                    <p className="text-[11px] tracking-normal text-muted-foreground font-medium">
                       {formatDate(attempt.submitted_at)} · {attempt.correct_count || 0}/{attempt.question_count || 0} correct
                     </p>
                   </div>

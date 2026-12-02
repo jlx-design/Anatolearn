@@ -10,7 +10,7 @@ export default function LandingFooter() {
           <Logo size="sm" />
           <span className="text-[14px] font-medium">{BRAND_NAME}</span>
         </div>
-        <p className="font-mono text-[9.5px] uppercase tracking-[0.18em]" style={{ color: 'rgba(20,32,29,0.4)' }}>
+        <p className="text-[11.5px] tracking-normal font-medium" style={{ color: 'rgba(20,32,29,0.4)' }}>
           {COPYRIGHT} · Designed &amp; built by {OWNER_NAME}
         </p>
       </div>

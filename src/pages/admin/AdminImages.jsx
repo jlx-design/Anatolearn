@@ -158,10 +158,10 @@ export default function AdminImages() {
             <div key={image.id} className="overflow-hidden rounded-lg border border-border bg-card">
               <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                 <Image src={image.file_url} alt={image.title} className="h-full w-full object-cover" />
-                <span className="absolute left-2.5 top-2.5 rounded bg-black/60 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-white/90 backdrop-blur">
+                <span className="absolute left-2.5 top-2.5 rounded bg-black/60 px-2 py-1 text-[11px] tracking-normal text-white/90 backdrop-blur font-medium">
                   {regionName(image.region)}
                 </span>
-                <span className="absolute bottom-2.5 left-2.5 rounded bg-white/90 px-2 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-black">
+                <span className="absolute bottom-2.5 left-2.5 rounded bg-white/90 px-2 py-1 text-[11px] tracking-normal text-black font-medium">
                   {image.pin_count || 0} pins
                 </span>
               </div>
@@ -169,7 +169,7 @@ export default function AdminImages() {
                 <div className="flex items-start justify-between gap-2">
                   <div className="min-w-0">
                     <p className="truncate text-[13.5px] font-medium">{image.title}</p>
-                    <p className="mt-0.5 truncate font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">{image.category}</p>
+                    <p className="mt-0.5 truncate text-[11px] tracking-normal text-muted-foreground font-medium">{image.category}</p>
                   </div>
                   <Switch checked={image.status === 'published'} onCheckedChange={() => toggleStatus(image)} aria-label="Publish specimen" />
                 </div>

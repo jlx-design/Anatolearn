@@ -103,7 +103,7 @@ export default function AdminStudents() {
                 </div>
                 <div className="min-w-0">
                   <p className="truncate text-[12px]">{row.programme || '—'}</p>
-                  <p className="truncate font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                  <p className="truncate text-[11px] tracking-normal text-muted-foreground font-medium">
                     {[row.university, row.level].filter(Boolean).join(' · ') || 'Profile not completed'}
                   </p>
                 </div>

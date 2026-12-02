@@ -33,4 +33,5 @@ export const STATION_SECONDS = 60;
 
 export const INK = '#f7f4ee'; // page background (light)
 export const BONE = '#14201d'; // primary text (dark ink)
-export const SERIF = { fontFamily: "'Fraunces', 'Iowan Old Style', Georgia, serif" };
+// Display type: Inter, heavy and tightly set (the name is kept so the sections need no changes).
+export const SERIF = { fontFamily: "'Inter', ui-sans-serif, system-ui, sans-serif", fontWeight: 650, letterSpacing: '-0.035em' };

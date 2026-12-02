@@ -88,17 +88,17 @@ export default function AdminQuestions() {
               </span>
               <div className="min-w-0 flex-1">
                 <p className="truncate text-[13px] font-medium">{pin.structure}</p>
-                <p className="truncate font-mono text-[9px] uppercase tracking-[0.12em] text-muted-foreground">
+                <p className="truncate text-[11px] tracking-normal text-muted-foreground font-medium">
                   {pin.image_title || 'Specimen'} · {regionName(pin.region)} · {pin.category || 'Other'}
                 </p>
               </div>
               <div className="flex shrink-0 items-center gap-1.5">
                 {pin.needs_review ? (
-                  <Badge variant="outline" className="border-amber-500/40 font-mono text-[8.5px] uppercase tracking-[0.12em] text-amber-600 dark:text-amber-400">
+                  <Badge variant="outline" className="border-amber-500/40 text-[11px] tracking-normal text-amber-600 dark:text-amber-400 font-medium">
                     needs review
                   </Badge>
                 ) : null}
-                <Button size="sm" variant={pin.status === 'approved' ? 'secondary' : 'outline'} className="h-7 px-2 font-mono text-[9.5px] uppercase tracking-[0.1em]" onClick={() => toggle(pin)}>
+                <Button size="sm" variant={pin.status === 'approved' ? 'secondary' : 'outline'} className="h-7 px-2 text-[11.5px] tracking-normal font-medium" onClick={() => toggle(pin)}>
                   {pin.status}
                 </Button>
                 <Button asChild size="sm" variant="ghost" className="h-7 px-2 text-[11.5px]">

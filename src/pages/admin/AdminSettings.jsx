@@ -59,9 +59,9 @@ export default function AdminSettings() {
               a non-administrator's write requests are rejected by the database itself.
             </p>
             <div className="flex flex-wrap gap-1.5 pt-1">
-              <Badge variant="secondary" className="font-mono text-[9px] uppercase tracking-[0.12em]">server-verified</Badge>
-              <Badge variant="secondary" className="font-mono text-[9px] uppercase tracking-[0.12em]">row-level security</Badge>
-              <Badge variant="secondary" className="font-mono text-[9px] uppercase tracking-[0.12em]">single identity</Badge>
+              <Badge variant="secondary" className="text-[11px] tracking-normal font-medium">server-verified</Badge>
+              <Badge variant="secondary" className="text-[11px] tracking-normal font-medium">row-level security</Badge>
+              <Badge variant="secondary" className="text-[11px] tracking-normal font-medium">single identity</Badge>
             </div>
             <p className="border-t border-border pt-3 text-[11.5px]">
               Retain the administrator role for jnyaope@gmail.com only. The workspace owner account jnyoape@gmail.com is also
@@ -75,7 +75,7 @@ export default function AdminSettings() {
           <div className="grid gap-2 text-[12.5px] leading-relaxed text-muted-foreground sm:grid-cols-3 lg:grid-cols-6">
             {['Import specimen', 'Attach numbered key', 'Place pins', 'Administrator verification', 'Steeplechase & exams', 'Marked feedback'].map((step, index) => (
               <div key={step} className="rounded border border-border p-3">
-                <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-primary">0{index + 1}</p>
+                <p className="text-[11px] tracking-normal text-primary font-medium">0{index + 1}</p>
                 <p className="mt-1 text-[12px] text-foreground">{step}</p>
               </div>
             ))}

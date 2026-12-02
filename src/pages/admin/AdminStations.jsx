@@ -178,7 +178,7 @@ export default function AdminStations() {
                   </p>
                 </div>
                 {(key.status || 'active') === 'hidden' ? (
-                  <Badge variant="outline" className="hidden shrink-0 font-mono text-[9px] uppercase tracking-[0.12em] sm:inline-flex">Hidden</Badge>
+                  <Badge variant="outline" className="hidden shrink-0 text-[11px] tracking-normal sm:inline-flex font-medium">Hidden</Badge>
                 ) : null}
                 <div className="flex shrink-0 items-center gap-1">
                   <Button variant="ghost" size="icon" className="h-8 w-8" onClick={() => { setEditing(key); setDialogOpen(true); }} aria-label="Edit station">

@@ -128,7 +128,7 @@ export default function Station({ stationKey, image, position, total, seconds, r
         {hasKey && view !== 'photo' ? (
           <div className="mx-auto w-full" style={fitStyle(keyRatio)}>
             <AnatomyViewer key={`k-${keySrc}`} src={keySrc} alt="Numbered key for this specimen" showPins={false} className="bg-white" />
-            <p className="mt-1.5 font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="mt-1.5 text-[11.5px] tracking-normal text-muted-foreground font-medium">
               Numbered key · find <span className="font-semibold text-primary">#{stationKey.number}</span> · pinch or use + to zoom
             </p>
           </div>
@@ -136,7 +136,7 @@ export default function Station({ stationKey, image, position, total, seconds, r
         {view !== 'key' ? (
           <div className="mx-auto w-full" style={fitStyle(photoRatio)}>
             <AnatomyViewer key={`p-${photoSrc}`} src={photoSrc} alt="Cadaveric specimen" showPins={false} />
-            <p className="mt-1.5 font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="mt-1.5 text-[11.5px] tracking-normal text-muted-foreground font-medium">
               Specimen · drag to pan · ⤢ for full screen
             </p>
           </div>
@@ -145,7 +145,7 @@ export default function Station({ stationKey, image, position, total, seconds, r
 
       {result ? (
         <div className={`mt-4 rounded-lg border p-4 ${result.verdict === 'correct' ? 'border-emerald-500/40 bg-emerald-500/5' : result.verdict === 'spelling' ? 'border-amber-500/40 bg-amber-500/5' : 'border-destructive/40 bg-destructive/5'}`}>
-          <p className={`font-mono text-[10px] uppercase tracking-[0.14em] ${VERDICT_STYLE[result.verdict] || ''}`}>{VERDICT_LABEL[result.verdict] || 'Not checked'}</p>
+          <p className={`text-[12px] tracking-normal ${VERDICT_STYLE[result.verdict] || ''} font-medium`}>{VERDICT_LABEL[result.verdict] || 'Not checked'}</p>
           <p className="mt-1 text-[15px] font-semibold">
             {result.verdict === 'error' ? 'Could not check this answer — carry on, it will still be marked at the end.' : `#${stationKey.number} · ${result.structure}`}
           </p>
@@ -187,7 +187,7 @@ export default function Station({ stationKey, image, position, total, seconds, r
       )}
 
       <div className="mt-4 flex items-center justify-between">
-        <p className="font-mono text-[9.5px] uppercase tracking-[0.14em] text-muted-foreground">
+        <p className="text-[11.5px] tracking-normal text-muted-foreground font-medium">
           Bassett {stationKey.bassett_no} · Stanford · CC BY-SA 4.0
         </p>
         <button type="button" onClick={onQuit} className="text-[11.5px] text-muted-foreground underline-offset-2 hover:underline">

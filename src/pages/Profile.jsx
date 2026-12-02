@@ -208,9 +208,9 @@ export default function Profile() {
             <p className="mt-2 truncate text-[13px] font-medium">{user?.full_name || 'Student'}</p>
             <p className="truncate text-[12px] text-muted-foreground">{user?.email}</p>
             <div className="mt-3 flex flex-wrap gap-1.5">
-              <Badge variant="secondary" className="font-mono text-[9px] uppercase tracking-[0.12em]">{user?.role || 'user'}</Badge>
+              <Badge variant="secondary" className="text-[11px] tracking-normal font-medium">{user?.role || 'user'}</Badge>
               {isAdmin ? (
-                <Badge className="gap-1 font-mono text-[9px] uppercase tracking-[0.12em]">
+                <Badge className="gap-1 text-[11px] tracking-normal font-medium">
                   <BadgeCheck className="h-3 w-3" /> Administrator
                 </Badge>
               ) : null}
@@ -221,7 +221,7 @@ export default function Profile() {
             <p className="text-[12.5px] leading-relaxed text-muted-foreground">
               {BRAND_NAME} · applied anatomy practical preparation. Designed and developed by Joshua Likem Nyoape, University of Ghana.
             </p>
-            <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.14em] text-muted-foreground">
+            <p className="mt-2 text-[11px] tracking-normal text-muted-foreground font-medium">
               {COPYRIGHT}
             </p>
           </div>
