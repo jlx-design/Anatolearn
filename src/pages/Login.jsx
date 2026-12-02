@@ -7,10 +7,12 @@ import { Label } from "@/components/ui/label";
 import { LogIn, Mail, Lock, Loader2 } from "lucide-react";
 import AuthLayout from "@/components/AuthLayout";
 import GoogleSignIn, { useGoogleEnabled } from "@/components/GoogleSignIn";
+import GmailLinkSignIn from "@/components/GmailLinkSignIn";
 import { safeReturnTo, hrefFor } from "@/lib/authReturnTo";
 
 export default function Login() {
   const googleOn = useGoogleEnabled();
+  const [usePassword, setUsePassword] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -63,7 +65,15 @@ export default function Login() {
         </div>
       )}
 
-      {googleOn === false ? (
+      {googleOn === false && !usePassword ? (
+        <>
+          <GmailLinkSignIn returnTo={returnTo} />
+          <button type="button" onClick={() => setUsePassword(true)} className="mt-4 block w-full text-center text-xs text-muted-foreground hover:underline">
+            Have a password? Sign in with it instead
+          </button>
+        </>
+      ) : null}
+      {googleOn === false && usePassword ? (
       <>
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="space-y-2">
