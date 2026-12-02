@@ -110,6 +110,7 @@ export default function Profile() {
         setProfile(created);
       }
       base44.auth.updateMe({ full_name: payload.full_name }).catch(() => {});
+      window.dispatchEvent(new Event('anatolearn:profile'));
       toast({ title: 'Profile saved' });
     } catch {
       toast({ title: 'Could not save your profile', variant: 'destructive' });

@@ -9,6 +9,7 @@ import { BRAND_NAME, BRAND_SHORT_NAME, BRAND_TAGLINE } from '@/lib/brand';
 import { useAuth } from '@/lib/AuthContext';
 import useIsAdmin from '@/hooks/useIsAdmin';
 import ThemeToggle from '@/components/layout/ThemeToggle';
+import UserAvatar from '@/components/layout/UserAvatar';
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -90,20 +91,10 @@ function Brand({ compact = false }) {
 }
 
 function UserCard({ user, onSignOut }) {
-  const initials = (user?.full_name || user?.email || 'JL')
-    .split(' ')
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0])
-    .join('')
-    .toUpperCase();
-
   return (
     <div className="border-t border-border p-3">
       <div className="flex items-center gap-2.5">
-        <div className="grid h-8 w-8 place-items-center rounded-full border border-border bg-secondary font-mono text-[10px] font-medium">
-          {initials}
-        </div>
+        <UserAvatar user={user} />
         <div className="min-w-0 flex-1">
           <p className="truncate text-[12.5px] font-medium">{user?.full_name || 'Student'}</p>
           <p className="truncate text-[11.5px] tracking-normal text-muted-foreground font-medium">{user?.role || 'learner'}</p>
@@ -202,9 +193,9 @@ export default function AppLayout() {
           </p>
           <div className="flex items-center gap-1">
             <ThemeToggle />
-            <div className="ml-1 grid h-8 w-8 place-items-center rounded-full border border-border bg-secondary font-mono text-[10px]">
-              {(user?.full_name || user?.email || 'JL').slice(0, 2).toUpperCase()}
-            </div>
+            <button type="button" onClick={() => navigate('/profile')} aria-label="Your profile" className="ml-1 rounded-full">
+              <UserAvatar user={user} className="h-9 w-9" />
+            </button>
           </div>
         </header>
 
