@@ -158,7 +158,7 @@ export default function AppLayout() {
       </aside>
 
       <div className="lg:pl-[260px]">
-        <header className="sticky top-0 z-30 flex h-[calc(3.5rem+env(safe-area-inset-top))] items-center pt-[env(safe-area-inset-top)] justify-between gap-3 border-b border-border bg-background/85 px-4 backdrop-blur-md sm:px-6">
+        <header className="sticky top-0 z-30 flex h-[calc(3.5rem+var(--safe-top))] items-center pt-[var(--safe-top)] justify-between gap-3 border-b border-border bg-background/85 px-4 backdrop-blur-md sm:px-6">
           <div className="flex items-center gap-3 lg:hidden">
             <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
               <SheetTrigger asChild>
@@ -166,7 +166,7 @@ export default function AppLayout() {
                   <Menu className="h-4.5 w-4.5" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="left" className="w-[280px] p-0 pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)] overflow-y-auto">
+              <SheetContent side="left" className="w-[280px] p-0 pt-[var(--safe-top)] pb-[env(safe-area-inset-bottom)] overflow-y-auto">
                 <SheetTitle className="sr-only">Navigation</SheetTitle>
                 <div className="px-5 pb-5 pt-6">
                   <Brand />

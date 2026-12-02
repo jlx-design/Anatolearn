@@ -237,3 +237,9 @@ body {
     font-size: 16px !important;
   }
 }
+
+/* Height of the phone's status bar / notch. iOS reports it through env(); main.jsx adds a
+   fallback for home-screen apps where the browser reports 0 but still draws under the bar. */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+}

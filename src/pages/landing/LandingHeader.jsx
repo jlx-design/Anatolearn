@@ -6,7 +6,7 @@ import { BONE, INK } from '@/pages/landing/media';
 
 export default function LandingHeader({ user, startHref }) {
   return (
-    <header className="mx-auto flex h-[calc(5rem+env(safe-area-inset-top))] pt-[env(safe-area-inset-top)] w-full max-w-[1240px] items-center justify-between px-5 sm:px-8">
+    <header className="mx-auto flex h-[calc(5rem+var(--safe-top))] pt-[var(--safe-top)] w-full max-w-[1240px] items-center justify-between px-5 sm:px-8">
       <Link to="/welcome" className="flex items-center gap-3">
         <Logo size="sm" />
         <span className="text-[15px] font-medium tracking-tight">{BRAND_NAME}</span>
