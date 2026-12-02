@@ -7,11 +7,12 @@ import { Label } from "@/components/ui/label";
 import { UserPlus, Mail, Lock, Loader2 } from "lucide-react";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import AuthLayout from "@/components/AuthLayout";
-import GoogleSignIn from "@/components/GoogleSignIn";
+import GoogleSignIn, { useGoogleEnabled } from "@/components/GoogleSignIn";
 import { toast } from "@/components/ui/use-toast";
 import { safeReturnTo, hrefFor } from "@/lib/authReturnTo";
 
 export default function Register() {
+  const googleOn = useGoogleEnabled();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
@@ -145,7 +146,7 @@ export default function Register() {
         </>
       }
     >
-      <GoogleSignIn onClick={handleGoogle} />
+      <GoogleSignIn onClick={handleGoogle} enabled={googleOn} />
 
       {error && (
         <div className="mb-4 p-3 rounded-lg bg-destructive/10 text-destructive text-sm">
@@ -153,6 +154,8 @@ export default function Register() {
         </div>
       )}
 
+      {googleOn === false ? (
+      <>
       <form onSubmit={handleSubmit} className="space-y-4">
         <div className="space-y-2">
           <Label htmlFor="email">Email</Label>
@@ -214,6 +217,8 @@ export default function Register() {
           )}
         </Button>
       </form>
+      </>
+      ) : null}
     </AuthLayout>
   );
 }

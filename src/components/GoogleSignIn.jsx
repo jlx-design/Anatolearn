@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import GoogleIcon from "@/components/GoogleIcon";
 import { SUPABASE_KEY, SUPABASE_URL } from "@/api/supabaseClient";
@@ -16,8 +17,9 @@ function googleEnabled() {
   return cached;
 }
 
-export default function GoogleSignIn({ onClick }) {
-  const [enabled, setEnabled] = useState(false);
+/** null while checking, then true/false. */
+export function useGoogleEnabled() {
+  const [enabled, setEnabled] = useState(null);
   useEffect(() => {
     let alive = true;
     googleEnabled().then((on) => alive && setEnabled(on));
@@ -25,6 +27,12 @@ export default function GoogleSignIn({ onClick }) {
       alive = false;
     };
   }, []);
+  return enabled;
+}
+
+// When Google is on, it is the only way in (email and password are hidden).
+export default function GoogleSignIn({ onClick, enabled }) {
+  if (enabled === null) return <div className="flex justify-center py-6"><Loader2 className="h-5 w-5 animate-spin text-muted-foreground" /></div>;
   if (!enabled) return null;
   return (
     <>
@@ -32,15 +40,9 @@ export default function GoogleSignIn({ onClick }) {
         <GoogleIcon className="w-5 h-5 mr-2" />
         Continue with Google
       </Button>
-
-      <div className="relative mb-6">
-        <div className="absolute inset-0 flex items-center">
-          <div className="w-full border-t border-border" />
-        </div>
-        <div className="relative flex justify-center text-xs uppercase">
-          <span className="bg-card px-3 text-muted-foreground">or</span>
-        </div>
-      </div>
+      <p className="text-center text-xs text-muted-foreground">
+        Use your Gmail account. New students get an account automatically the first time they sign in.
+      </p>
     </>
   );
 }
