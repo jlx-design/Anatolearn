@@ -205,3 +205,12 @@ body {
     animation: none;
   }
 }
+
+/* Stop the page sliding sideways on phones (wide decorative layers must never widen the page). */
+html,
+body {
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  max-width: 100%;
+}
