@@ -162,8 +162,8 @@ export default function AppLayout() {
           <div className="flex items-center gap-3 lg:hidden">
             <Sheet open={menuOpen} onOpenChange={setMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="-ml-2 h-12 w-12" aria-label="Open navigation">
-                  <Menu className="!h-7 !w-7" strokeWidth={2.25} />
+                <Button variant="ghost" size="icon" className="-ml-2 h-12 w-12 [&_svg]:size-7" aria-label="Open navigation">
+                  <Menu strokeWidth={2.25} />
                 </Button>
               </SheetTrigger>
               <SheetContent side="left" className="w-[280px] p-0 pt-[var(--safe-top)] pb-[env(safe-area-inset-bottom)] overflow-y-auto">
